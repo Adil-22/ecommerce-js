@@ -1,0 +1,551 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+     width: 100%;
+    background-color: black;
+     font-family: "Noto Sans", sans-serif;
+     font-weight: 500;
+     font-style: normal;
+     color: white;
+     scroll-behavior: smooth;
+  
+}
+.maindiv{
+    width: 100%;
+
+}
+
+.nav{
+    height: 100px;
+    width: 100%;
+    background-color:black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    border-bottom: 1px solid gray;
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+}
+.nav h1{
+    color: sienna;
+    font-size: 40px;
+}
+
+.options a{
+    
+    text-decoration: none;
+    color: white;
+    margin-left: 40px;
+    font-size: 20px;
+}
+
+.options i{
+    margin-left: 40px;
+    font-size: 30px;
+}
+
+.herosection{
+    height: 500px;
+    width: 100%;
+    gap: 300px;
+    display: flex;
+    margin-top: 100px;
+}
+
+.heroLeft{
+    height: 450px;
+    width: 45%;
+    margin-left: 50px;
+    padding-left: 50px;
+    padding-top: 120px;
+    
+}
+.heroPara{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.heroh1{
+    font-size: 20px;
+    margin-bottom: 10px;
+    
+}
+.heroh1 span{
+    color: sienna;
+}
+
+.heroButton{
+    margin-top: 10px;
+}
+
+.heroButton button{
+    height: 50px;
+    width: 200px;
+    background-color: sienna;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.heroRight{
+    height: 450px;
+    width: 55%;
+    margin-top: 60px;
+    margin-right: 100px;
+    
+}
+
+.heroRight img{
+    margin-top: 5px;
+    padding-right: 200px;
+    margin-bottom: 50px;
+}
+
+.shops{
+    height: 500px;
+    width: 100%;
+    margin-top: 20px;
+}
+.shopsh1{
+    font-size: 25px;
+    text-align: center;
+}
+
+.shopsBoxes{
+    height: 450px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 70px;
+}
+
+.shopBox1{
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+}  
+
+.image{
+    height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("shirt1.png" );
+    background-size: cover;
+}
+.shopBox1h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.shopsicon{
+    font-size: 25px;
+    color: rgb(255, 157, 0);
+    margin-left: 0px;
+     margin-top: 5px;
+
+}
+.shopsBtn button{
+    height: 40px;
+    width: 0px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(91, 45, 160);
+    color: white;
+    font-size: 20px;
+     margin-top: 10px;
+    margin-left: 30px;
+}
+.btnprice{
+    display: flex;
+    justify-items: center;
+}
+.price{
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.shopBox2{
+     height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+}
+
+.image2{
+    height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("tshirt.png");
+    background-size: cover;
+}
+.shopBox2h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.shopsicon{
+    font-size: 25px;
+    color: rgb(255, 157, 0);
+    margin-left: 0px;
+     margin-top: 5px;
+
+}
+.shopsBtn button{
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+    background-color: sienna;
+    color: white;
+    font-size: 20px;
+     margin-top: 10px;
+    margin-left: 30px;
+}
+
+.shopBox3{
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+}
+
+.image3{
+    height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("jeans.png" );
+    background-size: cover;
+}
+.shopBox3h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.shopsicon {
+    font-size: 25px;
+    color: rgb(255, 157, 0);
+    margin-left: 10px;
+     margin-top: 5px;
+
+}
+.shopsBtn button{
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+    background-color: sienna;
+    color: white;
+    font-size: 20px;
+     margin-top: 10px;
+    margin-left: 30px;
+}
+
+.shopBox4{
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+}
+.image4{
+    height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("tshirt1.png" );
+    background-size: cover;
+}
+.shopBox4h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.shopsicon{
+    font-size: 25px;
+    color: rgb(255, 157, 0);
+    margin-left: 0px;
+     margin-top: 5px;
+
+}
+.shopsBtn button{
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+    background-color: sienna;
+    color: white;
+    font-size: 20px;
+     margin-top: 10px;
+    margin-left: 30px;
+}
+
+.Girlsshops{
+     height: 500px;
+     width: 100%;
+    margin-top: 20px;
+}
+.shopBox5{
+     height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+}
+.shopBox5 h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+    
+}
+ .shopsicon1{
+    font-size: 25px;
+    color: rgb(255, 157, 0);
+    margin-left: 30px;
+     margin-top: 5px;
+
+}  
+
+.image5{
+     height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("girlstop.png" );
+    background-size: cover;
+}
+.shopBox6{
+     height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+
+}
+.shopBox6 h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+    
+}
+.image6{
+     height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("kurti.png" );
+    background-size: cover;
+}
+.shopBox7{
+     height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+
+}
+.shopBox7 h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+    
+}
+.image7{
+     height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("tshirtg.png" );
+    background-size: cover;
+}
+
+.shopBox8{
+     height: 400px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:white;
+
+}
+.shopBox8 h3{
+    color: black;
+    margin-top: 20px;
+    margin-left: 30px;
+    
+}
+.image8{
+     height: 250px;
+    width: 300px;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    background-color: gray;
+    border-bottom: 2px solid black;
+    background-image: url("kurti1.png" );
+    background-size: cover;
+}
+.blogs{
+     height: 400px;
+    width: 100%;
+   
+}
+.blogs-l-and-r{
+    height: 400px;
+    width: 100%;
+    
+    display: flex;
+}
+.blogs-h1{
+    font-size: 25px;
+    text-align: center;
+}
+.blogleft{
+    height: 400px;
+    width: 50%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blog-left-box{
+    height: 300px;
+    width: 500px;
+    border:2px solid white;
+    border-radius: 20px;
+    display: flex;
+}
+.blog-image-boy{
+    height: 280px;
+    width: 300px;
+    margin-left: 10px;
+    margin-top:10px ;
+    background-image: url("blogsboy.png");
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.blogBoyText{
+    height: 280px;
+   
+    margin-left: 20px;
+}
+.blogBoyText h2{
+    margin-top: 20px;
+}
+.blogBoyText p{
+    margin-top: 20px;
+}
+
+.blogBoyText button{
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    border: none;
+    background-color: sienna;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.blogBoyText a{
+    text-decoration: none;
+    color: white;
+}
+
+.blogright{
+    height: 400px;
+     width: 50%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blog-right-box{
+    height: 300px;
+    width: 500px;
+     border:2px solid white;
+    border-radius: 20px;
+    display: flex;
+}
+.blog-image-girl{
+    height: 280px;
+    width: 300px;
+    margin-left: 10px;
+    margin-top:10px ;
+    background-image: url("tshirtg.png");
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.bloggirlText{
+    height: 280px;
+   
+    margin-left: 20px;
+}
+.bloggirlText h2{
+    margin-top: 20px;
+}
+.bloggirlText p{
+    margin-top: 20px;
+}
+
+.bloggirlText button{
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    border: none;
+    background-color: sienna;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.bloggirlText a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer{
+    height: 300px;
+    width: 100%;
+    border-top: 2px solid gray;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ .footer h1{
+    font-size: 250px;
+    width: 300px;
+   margin-left: 40px;
+    color: sienna;
+ }
+
+ .footer .icons{
+    font-size:100px ;
+    margin-right: 40px;
+ }
+
+ 
+ 
